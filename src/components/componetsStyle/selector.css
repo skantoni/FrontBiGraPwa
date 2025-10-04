@@ -1,0 +1,63 @@
+/*****************************************************************************************/
+/*                                                                                       */
+/*         GlobalStyle                                                                   */
+/*         Date: 2025-09-11                                                              */
+/*         Author: rcs                                                                   */
+/*         Version: 1.0                                                                  */
+/*         All rights reserved                                                           */
+/*                                                                                       */
+/*****************************************************************************************/
+
+.selector {
+    border: var(--border);
+    border-radius: 4px;
+    padding: 10px ;
+    color: var(--text-color-primary);
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.selector select {
+    width: 100%;
+    height: 150px;
+    appearance: none;
+    -webkit-appearance: none; /* Safari/Chrome */
+    -moz-appearance: none;    /* Firefox */
+    background: transparent;
+    outline: none;
+}
+
+.selector option {
+    padding: 6px 8px;
+    border-radius: 3px;
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.selector select[multiple] {
+  border: none;          /* remove a borda */
+  outline: none;         /* remove o contorno azul no foco */
+  box-shadow: none;      /* remove sombras automáticas */
+  appearance: none;      /* remove estilo padrão do sistema */
+  -webkit-appearance: none; /* Safari/Chrome */
+  -moz-appearance: none;    /* Firefox */
+}
+
+
+.selector select[multiple] option:checked {
+  background: var(--text-color-secondry) linear-gradient(0deg, var(--text-color-secondry) 0%, var(--text-color-secondry) 100%) !important;
+  color: var(--text-color-white) !important;
+}
+
+
+.selector option:checked {
+  background-color: var(--text-color-secondry) !important;
+  color: var(--text-color-white) !important;
+}
+
+.selector option:focus,
+.selector option:hover {
+  background-color: var(--text-color-secondry) !important;
+  color: var(--text-color-white) !important;
+}

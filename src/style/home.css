@@ -1,0 +1,517 @@
+/*****************************************************************************************/
+/*                                                                                       */
+/*         Home                                                                          */
+/*         Date: 2025-09-17                                                              */
+/*         Author: rcs                                                                   */
+/*         Version: 1.0                                                                  */
+/*         All rights reserved                                                           */
+/*                                                                                       */
+/*****************************************************************************************/
+
+/**Header of Home**/
+.home .header {
+    width: calc(100% - 240px);
+    height: 52px;
+    padding: 0px 1rem;
+    background-color: #fff;
+    color: var(--text-color-primary);
+    border-bottom: var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.home .header .header_home {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.home .header .header_home .one .menu-btn {
+    background-color: var(--text-color-white);
+}
+
+.home .header .header_home .one i {
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.home .header .header_home .one i:hover {
+    color: var(--text-color-secondry);
+    transition: 0.4s;
+}
+
+.home .header .header_home .one {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.home .header .header_home .two {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.home .header .header_home .two .icon {
+    height: 32px;
+    width: 32px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.home .header .header_home .two .icon:hover {
+    color: var(--text-color-secondry);
+    transition: 0.4s;
+    background-color: #509ee310;
+}
+
+.home .header {
+    width: 100%;
+    height: 52px;
+    padding: 0px 1rem;
+    background-color: #fff;
+    color: var(--text-color-primary);
+    border-bottom: var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 101;
+    transition: left 0.3s cubic-bezier(.4,0,.2,1), width 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+.home.sidebar-open .header {
+    left: 240px;
+    width: calc(100% - 240px);
+}
+/**Header of Home**/
+
+
+
+
+/**Sidebar of Home**/
+.home .lateral ::-webkit-scrollbar {
+    width: 8px;
+}
+
+.home .lateral .sideBar h1 {
+    font-size: 1.5rem;
+    color: var(--text-color-secondry);
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+/* Sidebar animada */
+
+/* Sidebar animada */
+.home .lateral {
+    width: 240px;
+    height: 100vh;
+    border-right: var(--border);
+    background-color: var(--text-color-white);
+    padding: 10px 16px;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    transform: translateX(-100%);
+    transition: transform 0.3s cubic-bezier(.4,0,.2,1), box-shadow 0.3s cubic-bezier(.4,0,.2,1);
+}
+.home.sidebar-open .lateral,
+.home .lateral.show {
+    transform: translateX(0);
+}
+
+.home .main {
+    width: 100%;
+    height: calc(100vh - 52px);
+    position: fixed;
+    top: 52px;
+    left: 0;
+    background-color: var(--default-gray);
+    overflow: auto;
+    padding: 1rem;
+    transition: left 0.3s cubic-bezier(.4,0,.2,1), width 0.3s cubic-bezier(.4,0,.2,1);
+}
+.home.sidebar-open .main {
+    left: 240px;
+    width: calc(100% - 240px);
+}
+
+/* Responsividade e overlay mobile */
+@media (max-width: 800px) {
+  .home .lateral {
+    width: 80vw;
+    max-width: 320px;
+    min-width: 180px;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    z-index: 10000;
+    box-shadow: none; /* Remove shadow no mobile */
+  }
+  .home.sidebar-open .lateral {
+    transform: translateX(0);
+  }
+  .home .header {
+    left: 0 !important;
+    width: 100% !important;
+    transition: left 0.3s cubic-bezier(.4,0,.2,1), width 0.3s cubic-bezier(.4,0,.2,1);
+  }
+  .home.sidebar-open .header {
+    left: 0 !important;
+    width: 100% !important;
+  }
+  .home .main,
+  .home.sidebar-open .main {
+    left: 0 !important;
+    width: 100% !important;
+    transition: left 0.3s cubic-bezier(.4,0,.2,1), width 0.3s cubic-bezier(.4,0,.2,1);
+  }
+  /* Overlay escuro ao abrir sidebar */
+  .home.sidebar-open::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: #0007;
+    z-index: 1500;
+    pointer-events: auto;
+    transition: opacity 0.3s;
+  }
+}
+/*Sidebar and Main_Header resposivede*/
+
+
+
+
+
+/**main of Home**/
+.home .main {
+    width: 100%;
+    height: calc(100vh - 52px);
+    position: fixed;
+    top: 52px;
+    left: 0;
+    background-color: var(--default-gray);
+    overflow: auto;
+    padding: 1rem;
+    transition: left 0.3s cubic-bezier(.4,0,.2,1), width 0.3s cubic-bezier(.4,0,.2,1);
+}
+.home.sidebar-open .main {
+    left: 240px;
+    width: calc(100% - 240px);
+}
+
+/*Starrting*/
+.home .main .main_inicio {
+    width: 100%;
+    height: 100%;
+}
+
+.home .main .main_inicio .inicio_header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.home .main .main_inicio .inicio_header .inicio_date {
+    background: var(--text-color-white);
+    border-radius: 4px;
+    border: var(--border);
+    color: var(--text-color-primary);
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    cursor: pointer;
+}
+
+.home .main .main_inicio .inicio_header .inicio_date i {
+    margin-right: 4px;
+    font-size: 0.8rem;
+}
+
+.home .main .main_inicio .main_graph {
+    margin-top: 10px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.home .main .main_inicio .main_graph .main_graph_card {
+    background-color: var(--text-color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 2 45%;
+    min-width: 250px;
+    height: 330px;
+    border-radius: 8px;
+    padding: 25px 0;
+}
+
+.home .main .main_inicio .main_list {
+    margin-top: 10px;
+    width: 100%;
+    height: auto;
+    background-color: var(--text-color-white);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.home .main .main_inicio .main_list .main_list_header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border-bottom: var(--border);
+    color: var(--text-color-primary);
+    gap: 0.5rem;
+    padding-bottom: 3px;
+}
+
+.home .main .main_inicio .main_list .main_label_hist {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 0 0 2.4rem;
+    font-weight: bold;
+    color: var(--text-color-primary);
+}
+
+.home .main .main_inicio .main_list .main_label_hist .main_label_two {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    width: 40%;
+
+}
+/*Ending*/
+
+
+/*Starting*/
+.home .main .main_graficos {
+    width: 100%;
+    height: 100%;
+    overflow-y: scroll;
+}
+.home .main .main_graficos .main_graph_header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    margin-bottom: 20px;
+}
+
+.home .main .main_graficos .main_graph_cards {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.home .main .main_graficos .main_graph_cards .main_graph_card {
+    width: 350px;
+    height: 310px;
+    padding: 10px 2px 0;
+    background-color: var(--text-color-white);
+    border-radius: 4px;
+}
+
+.home .main .main_graficos .main_graph_cards .main_graph_card .main_graph_container {
+    width: 100%;
+    height: calc(100% - 40px);
+    margin-bottom: 5px;
+}
+
+.home .main .main_graficos .main_graph_cards .main_graph_card .main_grapf_content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    color: var(--text-color-primary);
+}
+
+.home .main .main_graficos .main_graph_cards .main_graph_card .main_grapf_content .main_switch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: -7px;
+}
+
+/*Ending*/
+
+
+/*Starting*/
+.home .main .main_basededados {
+    width: 100%;
+    height: 100%;
+    padding: 20px 25px;
+}
+
+.home .main .main_basededados .dataBase_header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 5px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--text-color-primary);
+    margin-bottom: 25px;
+}
+
+.home .main .main_basededados .dataBase_header i {
+    color: var(--text-color-secondry);
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home .main .main_basededados .dataBase_card {
+    background-color: var(--text-color-white);
+    width: 300px;
+    height: auto;
+    padding: 15px;
+    border-radius: 4px;
+    display: block;
+}
+
+.home .main .main_basededados .dataBase_card:hover {
+    box-shadow: var(--shadow);
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.home .main .main_basededados .dataBase_card .dataBase_icons {
+    color: var(--text-color-secondry);
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.home .main .main_basededados .dataBase_card .dataBase_icons i {
+    padding: 2px 8px;
+    font-size: 20px;
+    border-radius: 4px;
+    border: var(--border);
+}
+
+
+.home .main .main_basededados .dataBase_card span {
+    color: var(--text-color-primary);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.home .main .main_basededados .dataBase_card p {
+    color: var(--text-color-primary);
+    font-size: 12px;
+    line-height: 1.4;
+    text-align: justify;
+    padding-right: 6px;
+}
+
+/*Ending*/
+
+
+/*Starting*/
+.home .main .main_more {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home .main .main_more .more_card {
+    width: 350px;
+    height: auto;
+    padding: 35px 25px;
+    background-color: var(--text-color-white);
+    border-radius: 4px;
+    display: block;
+}
+
+.home .main .main_more .more_card i {
+    color: var(--text-color-secondry);
+    font-size: 48px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home .main .main_more .more_card span {
+    color: var(--text-color-primary);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.home .main .main_more .more_card p {
+    color: var(--text-color-primary);
+    font-size: 12px;
+    text-align: center;
+    margin-top: 6px;
+    line-height: 1.4;
+    padding-right: 6px;
+}
+
+.home .main .main_more .more_card .more_buttons {
+    width: 100%;
+    height: 32px;
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home .main .main_more .more_card .more_buttons .more_button {
+    padding: 10px 28px;
+    background-color: var(--text-color-secondry);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.home .main .main_more .more_card .more_buttons .more_button span {
+    color: var(--text-color-white);
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: -1px;
+}
+/*Ending*/
+
+/**main of Home**/

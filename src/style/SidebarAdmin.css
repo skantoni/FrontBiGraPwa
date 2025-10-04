@@ -1,0 +1,90 @@
+.sidebar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  height: calc(100vh - 59px);
+  width: 220px;
+  background: #fff;
+  border-right: var(--border);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-links {
+  width: 100%;
+  font-size: 15px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.sidebar-links i {
+  margin-right: 5px;
+}
+
+.sidebar-links a:hover {
+  color: var(--color-blue);
+}
+
+.sidebar-links .list-admin {
+  width: 100%;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.sidebar-links .list-admin {
+  color: var(--text-color-primary);
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: background 0.3s, border 0.3s;
+}
+
+.sidebar-links .list-admin:hover {
+  color:  var(--color-blue);   /* cor mais clara no hover */
+  border: var(--border);
+}
+
+.sidebar-links .list-admin.active {
+  color:  var(--color-blue);
+  border: var(--border);
+}
+
+/* só nos que são separadores */
+.sidebar-links li.divisor {
+  border-bottom: var(--border);
+  margin-bottom: 10px;   /* espaço extra abaixo */
+  padding-bottom: 10px;
+}
+
+@media (max-width: 450px) {
+    .sidebar {
+      display: none;
+    }
+    
+}
+
+/* Sidebar animada para admin */
+.lateral {
+  transition: transform 0.3s cubic-bezier(.4,0,.2,1);
+  transform: translateX(-100%);
+  z-index: 10000;
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+}
+.home.sidebar-open .lateral {
+  transform: translateX(0);
+}
+@media (min-width: 801px) {
+  .lateral {
+    transform: translateX(0);
+    position: static;
+    height: 100vh;
+  }
+}
+

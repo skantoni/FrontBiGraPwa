@@ -1,0 +1,196 @@
+/*****************************************************************************************/
+/*                                                                                       */
+/*         login                                                                         */
+/*         Date: 2025-09-12                                                              */
+/*         Author: rcs                                                                   */
+/*         Version: 1.0                                                                  */
+/*         All rights reserved                                                           */
+/*                                                                                       */
+/*****************************************************************************************/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Header Styling*/
+
+header {
+    position: fixed;
+    top: 30px;
+    width: auto;
+    height: 60px;
+    /*background-color: #000;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .head {
+    height: auto;
+    width: 470px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /*background-color: black;*/
+}
+
+@media screen and (max-width: 508px) {
+    header .head {
+        width: 100%;
+    }
+    
+}
+
+header .head .circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid ;
+    /*margin-left: 20px;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+header .head .active {
+    background-color: var(--text-color-secondry);
+    color: #fff;
+    border: none;
+}
+
+header .head .circle span {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+header .head .circle .lateral {
+    width: 55px;
+    height: 2px;
+    position: absolute;
+    background-color: var(--text-color-secondry);
+    margin-left: 95px;
+}
+
+@media screen and (max-width: 508px) {
+    header .head .circle .lateral {
+        display: none;
+    }
+    
+}
+/*Header Styling*/
+
+/* Global card Styling */
+.signUpCard main {
+    width: 600px;
+    height: auto;
+    min-height: 200px;
+    /*background-color: #000;*/
+    border-radius: 8px;
+    background-color: var(--background-color);
+    border: var(--border);
+    display: block;
+}
+
+@media screen and (max-width: 610px) {
+    .signUpCard {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .signUpCard main {
+        width: 90%;
+    }
+}
+
+.signUpCard main .cards hr {
+    color: var(--line-color);
+}
+
+/* Cards */
+
+.signUpCard main .cards {
+    padding: 25px 40px;
+}
+
+@media screen and (max-width: 650px) {
+    .signUpCard main .cards {
+        padding: 25px 15px;
+    }
+    
+}
+
+.signUpCard main .cards h1 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--text-color-secondry);
+    margin-bottom: 10px;
+}
+
+.signUpCard main .cards p {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--text-color-thirdy);
+    font-family: var(--font-family-p);
+    margin-bottom: 20px;
+}
+
+.signUpCard main .cards p span {
+    color: var(--text-color-secondry);
+    font-family: var(--font-family-p);
+    cursor: pointer;
+}
+
+.signUpCard main .cards .buttons {
+    display: flex;
+}
+
+.signUpCard main .cards .buttons .space {
+    margin: 0 5px;
+}
+/* Cards */
+
+
+/* Card One */
+.signUpCard main .cardOne {
+    width: 100%;
+    height: 100%;
+    /*background-color: #000;*/
+}
+/* Card One */
+
+
+
+/*Card Two*/
+.signUpCard main .cardTwo {
+    width: 100%;
+    height: 100%;
+    /*background-color: #000;*/
+}
+/*Card Two*/
+
+/*Card three*/
+.signUpCard main .CardFive .card p {
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.signUpCard main .CardFive .card {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border: var(--border);
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.signUpCard main .CardFive .card .select {
+    height: 24px;
+    margin-right: 8px;
+}
+/*Card three*/
+
+/* Global card Styling */

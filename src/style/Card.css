@@ -1,0 +1,38 @@
+.main_admin {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: transparent;
+  height: calc(100vh - 59px);
+  width: calc(100% - 220px);
+}
+/*
+.main_admin h1 {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #2d2d2d;
+  margin-top: -200px;
+}
+
+.card_admin {
+  background: #fff;
+  border-radius: 8px;
+  padding: 250px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  max-width: 800px;
+  margin-top: 10px;
+}
+
+.card_admin h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #333;
+}*/
+
+@media (max-width: 550px) {
+  .main_admin {
+    height: calc(100vh - 59px);
+    width: 100%;
+  }
+}

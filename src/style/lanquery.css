@@ -1,0 +1,209 @@
+/*****************************************************************************************/
+/*                                                                                       */
+/*         GlobalStyle                                                                   */
+/*         Date: 2025-10-01                                                              */
+/*         Author: rcs                                                                   */
+/*         Version: 1.0                                                                  */
+/*         All rights reserved                                                           */
+/*                                                                                       */
+/*****************************************************************************************/
+
+.main .query_main .lanquery_container {
+    width: 100%;
+    height: calc(100% - 60px);
+    display: flex;
+    background: transparent;
+}
+
+.main .query_main .lanquery_container .lanquery_content {
+    width: 100%;
+    height: calc(100% - 120px);
+    padding: 15px;
+    overflow-y: scroll;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main .query_main .lanquery_container .lanquery_content .lanquery_content_one {
+    width: 80%;
+    height: 400px;
+    margin-bottom: 15px;
+}
+
+.main .query_main .lanquery_container .lanquery_content .lanquery_content_two {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main .query_main .lanquery_container .lanquery_content .lanquery_content_two .lanquery_two_consult {
+    width: 400px;
+    height: 300px;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.main .query_main .lanquery_container .lanquery_content .lanquery_content_two .lanquery_two_consult h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--text-color-primary);
+}
+
+.main .query_main .lanquery_container .lanquery_content .lanquery_content_two .lanquery_two_consult span {
+    font-size: 14px;
+    color: var(--text-color-secondry);
+}
+
+.main .query_main .lanquery_container .lanquery_bottom {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    padding: 5px 15px;
+}
+
+.main .query_main .lanquery_container .lanquery_bottom .lanquery_button_bottom {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main .query_main .lanquery_container .lanquery_bottom .lanquery_buttons_bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: var(--border);
+    padding-top: 5px;
+}
+
+.main .query_main .lanquery_container .lanquery_buttons_bottom .lanquery_button_icon i {
+    color: var(--text-color-primary);
+}
+
+.section.slide-section {
+  transition: transform 0.4s cubic-bezier(.77,0,.18,1);
+  transform: translateX(100%);
+  /* outros estilos já existentes */
+}
+.section.slide-section.show {
+  transform: translateX(0);
+}
+
+.sidepanel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: 100vh;
+  background: var(--text-color-white);
+  border: var(--border);
+
+  transform: translateX(100%);
+  opacity: 0;
+  pointer-events: none;
+
+  transition:
+    transform 0.4s ease-in-out,
+    opacity 0.3s ease-in-out;
+
+  z-index: 20000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sidepanel.open {
+  transform: translateX(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.sidepanel-content {
+  padding: 32px 24px;
+  width: 100%;
+}
+
+.sidepanel .sidepanel-content .sidepanel_header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sidepanel .sidepanel-content .sidepanel_header .sidebar_head {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.sidepanel .sidepanel-content .sidepanel_header .sidebar_head i {
+    font-size: 16px;
+    color: var(--text-color-secondry);
+}
+
+.sidepanel .sidepanel-content .sidepanel_header h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text-color-secondry);
+}
+
+.sidepanel .sidepanel-content .sidepanel_header i {
+    font-size: 20px;
+    color: var(--text-color-secondry);
+    cursor: pointer;
+}
+
+.sidepanel .sidepanel-content .sidebar_container {
+  width: 100%;
+  height: calc(100vh - 80px);
+  overflow-y: scroll;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 25px 5px 0;
+}
+
+.sidepanel .sidepanel-content .sidebar_container .sidebar_card {
+  border: var(--border);
+  width: 70px;
+  height: 70px;
+  display: inline-block;
+  text-align: center;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text-color-primary);
+  padding: 5px 5px;
+}
+
+.sidepanel .sidepanel-content .sidebar_container .sidebar_card span {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.sidebar_card {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: #f5f5f5;
+  text-align: center;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.sidebar_card.active,
+.sidebar_card:hover {
+  background: var(--text-color-secondry);
+  color: #fff !important;
+  box-shadow: 0 2px 8px #0002;
+}
+.sidebar_card span {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+
+

@@ -1,0 +1,94 @@
+:root {
+  --border: 1px solid #ffffff3f;
+  --color-blue: #4F8BDE;
+  --color-white: #fff;
+  --color-violeto: #9c3edb8c;
+  --border: 1px solid #eeecec;
+}
+
+/* Navbar.css */
+.navbar {
+  width: 100%;
+  background: var(--color-blue);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  border-bottom: var(--border);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* brand (titulo) */
+.navbar .brand {
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 0.4px;
+  margin-right: 5px;
+}
+
+/* nav links */
+.navbar .mini_nav .links {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 25px;
+}
+
+.navbar button {
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.navbar .mini_nav a {
+  padding: 4px 12px;
+  border: var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar .mini_nav a:hover {
+  background: rgba(255, 255, 255, 0.2); /* fundo claro translúcido */
+}
+
+.navbar .mini_nav a { text-decoration: none; color: inherit; }
+
+/* === RESPONSIVIDADE === */
+/* Quando a tela for menor que 768px (smartphone) */
+@media (max-width: 768px) {
+  .navbar-nav {
+    display: flex;
+    flex-direction: column; /* links em coluna */
+    align-items: center;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 0.9rem;
+    padding: 0.3rem 0.5rem;
+    text-align: center;
+    width: 100%;
+  }
+}
+
+  .show-admin-nav {
+    display: none;
+  }
+
+@media (max-width: 440px) {
+  .navbar .brand {
+    display: none;
+  }
+  .show-admin-nav {
+    display: inline;
+    cursor: pointer;
+  }
+}

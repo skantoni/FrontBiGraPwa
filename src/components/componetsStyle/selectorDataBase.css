@@ -1,0 +1,47 @@
+/*****************************************************************************************/
+/*                                                                                       */
+/*         GlobalStyle                                                                   */
+/*         Date: 2025-09-11                                                              */
+/*         Author: rcs                                                                   */
+/*         Version: 1.0                                                                  */
+/*         All rights reserved                                                           */
+/*                                                                                       */
+/*****************************************************************************************/
+
+.selectorDataBase {
+    border: var(--border);
+    border-radius: 4px;
+    color: var(--text-color-primary);
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.selectorDataBase .selecters {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.selectorDataBase .selecters .select {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.selectorDataBase .selecters .select:hover {
+    background-color: rgba(106, 128, 134, 0.048);
+}
+
+.selectorDataBase .selecters .active {
+    border-bottom: var(--border);
+}
+
+.selectorDataBase .selecters .select .add i {
+    color: var(--default-green);
+}
+
